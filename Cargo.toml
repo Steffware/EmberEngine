@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/engine-core",
+    "crates/engine-render",
+    "crates/engine-text",
+    "examples/sandbox",
+]
+
+[workspace.dependencies]
+winit = "0.30"
+wgpu = "24"
+pollster = "0.4"
+glyphon = "0.8"
+cosmic-text = "0.12"
+image = "0.25"
+anyhow = "1"

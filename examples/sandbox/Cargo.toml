@@ -1,0 +1,14 @@
+[package]
+name = "sandbox"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+engine-core = { path = "../../crates/engine-core" }
+engine-render = { path = "../../crates/engine-render" }
+engine-text = { path = "../../crates/engine-text" }
+
+winit.workspace = true
+wgpu.workspace = true
+pollster.workspace = true
+anyhow.workspace = true
